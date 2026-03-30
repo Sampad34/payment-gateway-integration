@@ -24,7 +24,7 @@ const PaymentButton = () => {
       return;
     }
 
-    const { data: order } = await createOrder({ amount: 100 });
+    const { data: order } = await createOrder({ amount: 10 });
 
     const options = {
        key: import.meta.env.VITE_RAZORPAY_KEY_ID, // ✅ replace this
@@ -51,7 +51,7 @@ const PaymentButton = () => {
       onClick={handlePayment}
       className="bg-blue-500 text-white px-6 py-3 rounded"
     >
-      Pay ₹100
+      Pay ₹10
     </button>
   );
 };
